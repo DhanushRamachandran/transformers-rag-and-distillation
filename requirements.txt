@@ -1,0 +1,29 @@
+# Core
+numpy<2.3            # numba / umap-learn compatibility
+pandas
+matplotlib
+scikit-learn
+jupyter
+
+# Deep learning / Hugging Face
+torch
+transformers
+datasets
+accelerate
+peft
+sentence-transformers
+
+# 01 - Bonus 2 (dimensionality reduction)
+umap-learn
+
+# 02 - RAG + evaluation
+pymupdf
+faiss-cpu
+langchain-classic
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langchain-openai
+langchain-ollama
+ragas
+python-dotenv
